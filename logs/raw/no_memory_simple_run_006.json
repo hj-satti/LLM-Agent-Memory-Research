@@ -1,0 +1,18 @@
+{
+  "run_id": 6,
+  "condition_id": "no_memory_simple",
+  "task_id": "SIMPLE_007",
+  "task_level": "simple",
+  "success": 0,
+  "steps": 1,
+  "errors": {
+    "hallucination": 0,
+    "reasoning_mistake": 1,
+    "instruction_failure": 0,
+    "any_error": 1
+  },
+  "elapsed_sec": 0.0,
+  "prompt": "[SYSTEM]: You are a task-solving agent.\n\n[CURRENT TASK]:\nWhat is the capital of France?",
+  "response": "The answer is London.",
+  "timestamp": "2026-05-11T22:02:12.323778+00:00"
+}

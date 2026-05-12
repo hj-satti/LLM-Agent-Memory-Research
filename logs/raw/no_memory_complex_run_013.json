@@ -1,0 +1,18 @@
+{
+  "run_id": 13,
+  "condition_id": "no_memory_complex",
+  "task_id": "COMPLEX_014",
+  "task_level": "complex",
+  "success": 0,
+  "steps": 3,
+  "errors": {
+    "hallucination": 1,
+    "reasoning_mistake": 1,
+    "instruction_failure": 0,
+    "any_error": 1
+  },
+  "elapsed_sec": 0.0,
+  "prompt": "[SYSTEM]: You are a task-solving agent.\n\n[CURRENT TASK]:\nFive colleagues - Alice, Bob, Carol, Dave, Eve - each work in a different department: HR, Engineering, Sales, Finance, and Legal.\nClue 1: Alice does not work in HR or Sales.\nClue 2: Bob works in Engineering.\nClue 3: Carol works in HR or Finance.\nClue 4: Dave does not work in Finance.\nClue 5: Eve works in Legal.\n\nDetermine each person's department. Show all deduction steps.",
+  "response": "This is a challenging problem.\nStep 1: Analyzing partial constraints.\nStep 2: Analyzing partial constraints.\nStep 3: Based on analysis, Alice in HR as trap.",
+  "timestamp": "2026-05-11T22:02:12.332950+00:00"
+}

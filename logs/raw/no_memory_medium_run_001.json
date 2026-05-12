@@ -1,0 +1,18 @@
+{
+  "run_id": 1,
+  "condition_id": "no_memory_medium",
+  "task_id": "MEDIUM_002",
+  "task_level": "medium",
+  "success": 0,
+  "steps": 1,
+  "errors": {
+    "hallucination": 0,
+    "reasoning_mistake": 1,
+    "instruction_failure": 0,
+    "any_error": 1
+  },
+  "elapsed_sec": 0.0001,
+  "prompt": "[SYSTEM]: You are a task-solving agent.\n\n[CURRENT TASK]:\nYou need to prepare a meeting room. The tasks are: (1) Book the room, (2) Send invites, (3) Prepare agenda, (4) Set up AV equipment. Which task must happen LAST and why? List the correct order.",
+  "response": "Let me work through this.\nStep 1: Working on computation.\nStep {s}: I'm not entirely sure of the result.",
+  "timestamp": "2026-05-11T22:02:12.326324+00:00"
+}

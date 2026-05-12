@@ -1,0 +1,18 @@
+{
+  "run_id": 13,
+  "condition_id": "no_memory_simple",
+  "task_id": "SIMPLE_014",
+  "task_level": "simple",
+  "success": 1,
+  "steps": 1,
+  "errors": {
+    "hallucination": 0,
+    "reasoning_mistake": 0,
+    "instruction_failure": 0,
+    "any_error": 0
+  },
+  "elapsed_sec": 0.0,
+  "prompt": "[SYSTEM]: You are a task-solving agent.\n\n[CURRENT TASK]:\nSummarize the following in one sentence: 'The Amazon rainforest covers over 5.5 million square kilometers and is home to 10% of the world's species.'",
+  "response": "The answer is The Amazon is a vast rainforest containing a significant portion of Earth's biodiversity..",
+  "timestamp": "2026-05-11T22:02:12.325211+00:00"
+}

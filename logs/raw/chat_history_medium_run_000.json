@@ -1,0 +1,18 @@
+{
+  "run_id": 0,
+  "condition_id": "chat_history_medium",
+  "task_id": "MEDIUM_001",
+  "task_level": "medium",
+  "success": 0,
+  "steps": 2,
+  "errors": {
+    "hallucination": 1,
+    "reasoning_mistake": 1,
+    "instruction_failure": 0,
+    "any_error": 1
+  },
+  "elapsed_sec": 0.0,
+  "prompt": "[SYSTEM]: You are a task-solving agent.\n\n[CURRENT TASK]:\nA store sells apples for $1.20 each and oranges for $0.80 each. John buys 5 apples and 3 oranges. He pays with a $10 bill. How much change does he receive? Show your steps.",
+  "response": "Let me work through this.\nStep 1: Working on computation.\nStep 2: The result is $3.40.",
+  "timestamp": "2026-05-11T22:02:12.337459+00:00"
+}

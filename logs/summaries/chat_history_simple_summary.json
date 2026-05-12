@@ -1,0 +1,9 @@
+{
+  "n": 15,
+  "task_success_rate": 0.8,
+  "avg_steps": 1.6666666666666667,
+  "error_rate": 0.2,
+  "std_success": 0.4140393356054125,
+  "std_steps": 0.4879500364742666,
+  "std_errors": 0.4140393356054125
+}

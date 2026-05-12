@@ -1,0 +1,18 @@
+{
+  "run_id": 1,
+  "condition_id": "structured_simple",
+  "task_id": "SIMPLE_002",
+  "task_level": "simple",
+  "success": 1,
+  "steps": 1,
+  "errors": {
+    "hallucination": 0,
+    "reasoning_mistake": 0,
+    "instruction_failure": 0,
+    "any_error": 0
+  },
+  "elapsed_sec": 0.0,
+  "prompt": "[SYSTEM]: You are a task-solving agent. You have access to prior context.\n\n[CONVERSATION HISTORY]:\n[MEMORY KEY: SIMPLE_001]\nThe answer is London.\n\n[CURRENT TASK]:\nSummarize the following in one sentence: 'The Amazon rainforest covers over 5.5 million square kilometers and is home to 10% of the world's species.'",
+  "response": "The answer is The Amazon is a vast rainforest containing a significant portion of Earth's biodiversity..",
+  "timestamp": "2026-05-11T22:02:12.346944+00:00"
+}

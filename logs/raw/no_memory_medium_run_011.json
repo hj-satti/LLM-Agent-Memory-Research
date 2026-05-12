@@ -1,0 +1,18 @@
+{
+  "run_id": 11,
+  "condition_id": "no_memory_medium",
+  "task_id": "MEDIUM_012",
+  "task_level": "medium",
+  "success": 0,
+  "steps": 1,
+  "errors": {
+    "hallucination": 0,
+    "reasoning_mistake": 1,
+    "instruction_failure": 0,
+    "any_error": 1
+  },
+  "elapsed_sec": 0.0,
+  "prompt": "[SYSTEM]: You are a task-solving agent.\n\n[CURRENT TASK]:\nIf it is raining, Anna takes the bus. If the bus is full, she takes a taxi. If it is not raining, she walks. Today it is raining and the bus is full. What does Anna do? Then: If taxis cost $5 per ride and she rides 4 days like this in a month, what is her monthly taxi cost?",
+  "response": "Let me work through this.\nStep 1: Working on computation.\nStep {s}: I'm not entirely sure of the result.",
+  "timestamp": "2026-05-11T22:02:12.328169+00:00"
+}

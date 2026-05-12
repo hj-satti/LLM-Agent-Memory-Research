@@ -1,0 +1,10 @@
+Memory Type,Task Level,Success Rate,Avg Steps,Error Rate,Std Success,Std Steps,Std Errors
+chat_history,complex,0.4,5.33,0.6,0.507,0.816,0.507
+no_memory,complex,0.133,2.67,0.867,0.352,0.488,0.352
+structured,complex,0.533,5.4,0.467,0.516,1.121,0.516
+chat_history,medium,0.533,4.27,0.467,0.516,0.799,0.516
+no_memory,medium,0.333,1.47,0.667,0.488,0.516,0.488
+structured,medium,0.8,4.4,0.2,0.414,0.91,0.414
+chat_history,simple,0.8,1.67,0.2,0.414,0.488,0.414
+no_memory,simple,0.667,1.0,0.333,0.577,0.0,0.577
+structured,simple,0.933,1.87,0.067,0.258,0.352,0.258

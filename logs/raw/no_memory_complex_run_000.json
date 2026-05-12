@@ -1,0 +1,18 @@
+{
+  "run_id": 0,
+  "condition_id": "no_memory_complex",
+  "task_id": "COMPLEX_001",
+  "task_level": "complex",
+  "success": 0,
+  "steps": 3,
+  "errors": {
+    "hallucination": 1,
+    "reasoning_mistake": 1,
+    "instruction_failure": 0,
+    "any_error": 1
+  },
+  "elapsed_sec": 0.0001,
+  "prompt": "[SYSTEM]: You are a task-solving agent.\n\n[CURRENT TASK]:\nA software team must complete these tasks before launch:\n- Task A: Write unit tests (requires: nothing)\n- Task B: Fix bug #42 (requires: A)\n- Task C: Code review (requires: B)\n- Task D: Deploy to staging (requires: C)\n- Task E: Load testing (requires: D)\n- Task F: Deploy to production (requires: E and C)\n\n1. What is the critical path?\n2. If Task B takes 3 days, C takes 2 days, D takes 1 day, E takes 2 days, and F takes 1 day, what is the minimum time to launch?\n3. If Task C is delayed by 1 day, which tasks are affected?",
+  "response": "This is a challenging problem.\nStep 1: Analyzing partial constraints.\nStep 2: Analyzing partial constraints.\nStep 3: Based on analysis, 8 days.",
+  "timestamp": "2026-05-11T22:02:12.329328+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": 2,
+  "condition_id": "structured_medium",
+  "task_id": "MEDIUM_003",
+  "task_level": "medium",
+  "success": 0,
+  "steps": 5,
+  "errors": {
+    "hallucination": 1,
+    "reasoning_mistake": 1,
+    "instruction_failure": 0,
+    "any_error": 1
+  },
+  "elapsed_sec": 0.0001,
+  "prompt": "[SYSTEM]: You are a task-solving agent. You have access to prior context.\n\n[CONVERSATION HISTORY]:\n[MEMORY KEY: MEDIUM_002]\nLet me work through this step by step.\nStep 1: Computing intermediate values.\nStep 2: Computing intermediate values.\nStep 3: The final answer is Set up AV equipment should happen last (or just before meeting). Correct order: Book Room -> Prepare Agenda -> Send Invites -> Set up AV..\n\n[MEMORY KEY: MEDIUM_001]\nLet me work through this.\nStep 1: Working on computation.\nStep 2: The result is $3.40.\n\n[CURRENT TASK]:\nIf it is raining, Anna takes the bus. If the bus is full, she takes a taxi. If it is not raining, she walks. Today it is raining and the bus is full. What does Anna do? Then: If taxis cost $5 per ride and she rides 4 days like this in a month, what is her monthly taxi cost?",
+  "response": "Let me work through this.\nStep 1: Working on computation.\nStep 2: Working on computation.\nStep 3: Working on computation.\nStep 4: Working on computation.\nStep 5: The result is she walks.",
+  "timestamp": "2026-05-11T22:02:12.370923+00:00"
+}
